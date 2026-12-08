@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2026-12-08 | [🧠 OpenEuroLLM lanza Prelude 9B: el primer LLM europeo que abre pesos, datos de entrenamiento, checkpoints y hasta los logs — Apache 2.0](/noticias/2026-12-08-openeurollm-prelude-9b-datos-checkpoints-logs-apache-2) | OpenEuroLLM / heise online | 🧠 modelos |
 | 2026-11-15 | [🧠 Runway libera Praxis-1: un modelo de vídeo preentrenado que controla robots físicos, con pesos y código bajo Apache 2.0](/noticias/2026-11-15-runway-praxis-1-open-weight-video-robot-control-apache-2) | The Decoder / Runway | 🧠 modelos |
 | 2026-11-14 | [🧠 Thinking Machines libera los pesos de Inkling 2 Small: 594B parámetros (17B activos) multimodal y Apache 2.0 tras tests de seguridad externos](/noticias/2026-11-14-thinking-machines-inkling-2-small-open-weights-apache-2) | Thinking Machines Lab / Hugging Face | 🧠 modelos |
 | 2026-11-13 | [🧠 Google lanza Gemini 4 Hydrogen: el «Flash» de Gemini 4 marca 51 en AAII, supera a Argon gratis y será el motor de Google Search](/noticias/2026-11-13-google-gemini-4-hydrogen-free-tier-niveles-razonamiento-xhigh) | Google Blog / Simon Willison / Ars Technica | 🧠 modelos |
