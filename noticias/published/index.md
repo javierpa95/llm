@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2026-12-09
+updated: 2026-12-10
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2026-12-10 | [🔬 OpenAI publica textGrain: su marca de agua detecta el 90% de los textos intactos, pero borrar el 20% de las palabras la hunde al 47%](/noticias/2026-12-10-openai-textgrain-marca-agua-texto-fragil) | The Decoder / OpenAI | 🔬 investigación |
 | 2026-12-09 | [🧠 Cohere lanza Transcribe 2 y Transcribe 2 Nano: el ASR open-weight líder del ranking ahora también cabe en un navegador](/noticias/2026-12-09-cohere-transcribe-2-nano-open-asr-apache-2-voz-local-navegador) | The Decoder / Cohere / Simon Willison | 🧠 modelos |
 | 2026-12-08 | [🧠 OpenEuroLLM lanza Prelude 9B: el primer LLM europeo que abre pesos, datos de entrenamiento, checkpoints y hasta los logs — Apache 2.0](/noticias/2026-12-08-openeurollm-prelude-9b-datos-checkpoints-logs-apache-2) | OpenEuroLLM / heise online | 🧠 modelos |
 | 2026-11-15 | [🧠 Runway libera Praxis-1: un modelo de vídeo preentrenado que controla robots físicos, con pesos y código bajo Apache 2.0](/noticias/2026-11-15-runway-praxis-1-open-weight-video-robot-control-apache-2) | The Decoder / Runway | 🧠 modelos |
