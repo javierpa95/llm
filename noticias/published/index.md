@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2026-12-14
+updated: 2026-12-15
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2026-12-15 | [🧠 DeepSeek actualiza V4.1-Flash a la versión 1214: pesos abiertos MIT con agentica acelerada](/noticias/2026-12-15-deepseek-v41-flash-1214) | VentureBeat / The Decoder | 🧠 modelos |
 | 2026-12-13 | [🧠 Cloudflare lanza Clef 2: su decision model open-weight acepta texto, JSON e imágenes, lidera 9 de 12 benchmarks y el output es gratis](/noticias/2026-12-13-cloudflare-clef-2-decision-model-multimodal-apache-2) | Cloudflare / MarkTechPost | 🧠 modelos |
 | 2026-12-12 | [🧠 OpenAI lanza GPT-6.3 Astra: percepción nativa de audio y vídeo, modo Persistent de 24 horas y corrección exprés tras la tormenta de GPT-6.2](/noticias/2026-12-12-gpt-6-3-astra-audio-video-persistent-mode) | OpenAI / VentureBeat | 🧠 modelos |
 | 2026-12-11 | [🧠 Zyphra lanza ZAYA1.5-8B-Diffusion: decodificación difusión sin modelo draft que corre hasta 2,1× más rápido con la misma distribución](/noticias/2026-12-11-zyphra-zaya1-5-8b-difusion-self-speculative) | Zyphra / Hugging Face | 🧠 modelos |
