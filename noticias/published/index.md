@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2026-12-15
+updated: 2026-12-16
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2026-12-16 | [🧠 NVIDIA lanza Nemotron 3.5 Decision: un modelo abierto de 8B que devuelve probabilidades en 18 ms sin escribir una palabra](/noticias/2026-12-16-nvidia-nemotron-3-5-decision-8b-open-weight) | TechCrunch / NVIDIA Technical Blog | 🧠 modelos |
 | 2026-12-15 | [🧠 DeepSeek actualiza V4.1-Flash a la versión 1214: pesos abiertos MIT con agentica acelerada](/noticias/2026-12-15-deepseek-v41-flash-1214) | VentureBeat / The Decoder | 🧠 modelos |
 | 2026-12-13 | [🧠 Cloudflare lanza Clef 2: su decision model open-weight acepta texto, JSON e imágenes, lidera 9 de 12 benchmarks y el output es gratis](/noticias/2026-12-13-cloudflare-clef-2-decision-model-multimodal-apache-2) | Cloudflare / MarkTechPost | 🧠 modelos |
 | 2026-12-12 | [🧠 OpenAI lanza GPT-6.3 Astra: percepción nativa de audio y vídeo, modo Persistent de 24 horas y corrección exprés tras la tormenta de GPT-6.2](/noticias/2026-12-12-gpt-6-3-astra-audio-video-persistent-mode) | OpenAI / VentureBeat | 🧠 modelos |
