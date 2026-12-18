@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2026-12-17
+updated: 2026-12-18
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2026-12-18 | [🧠 Mistral lanza Mistral 5 («NemoChonks»): Nano y Flash son open-weight, entrenados con NVIDIA, y Flash marca 40 en el índice de AA siendo el mejor modelo abierto construido fuera de China](/noticias/2026-12-18-mistral-5-nanochonks-nano-flash-open-weights) | VentureBeat / Mistral AI | 🧠 modelos |
 | 2026-12-16 | [🧠 Google lanza Gemini Titanium: su primer frontier dedicado a ciberseguridad, que encontró más de 100 zero-days en 48 horas](/noticias/2026-12-16-gemini-titanium-cybersecurity-frontier-model-fairwind-beacon) | Google / TechCrunch / The Decoder | 🧠 modelos |
 | 2026-12-16 | [🧠 NVIDIA lanza Nemotron 3.5 Decision: un modelo abierto de 8B que devuelve probabilidades en 18 ms sin escribir una palabra](/noticias/2026-12-16-nvidia-nemotron-3-5-decision-8b-open-weight) | TechCrunch / NVIDIA Technical Blog | 🧠 modelos |
 | 2026-12-15 | [🧠 DeepSeek actualiza V4.1-Flash a la versión 1214: pesos abiertos MIT con agentica acelerada](/noticias/2026-12-15-deepseek-v41-flash-1214) | VentureBeat / The Decoder | 🧠 modelos |
