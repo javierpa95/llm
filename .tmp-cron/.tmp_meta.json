@@ -1,0 +1,372 @@
+{
+ "43148114": {
+  "doi": "10.1200/CCI-26-00143",
+  "pubdate_raw": "2026Oct-Dec",
+  "year": "2026",
+  "month": "",
+  "day": "",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "JCO Clin Cancer Inform",
+  "history": {
+   "medline": "20261271840",
+   "pubmed": "20261271839",
+   "entrez": "2026127163"
+  },
+  "pubdate_summary": "2026 Oct-Dec",
+  "epubdate": "2026 Dec 7",
+  "sortpubdate": "2026/10/01 00:00",
+  "source": "JCO Clin Cancer Inform",
+  "title_summary": "Guideline-Based Retrieval-Augmented Generation for Large Language Model Cancer Treatment Recommendations: A Mu"
+ },
+ "43155893": {
+  "doi": "10.1002/nop2.71006",
+  "pubdate_raw": "2026Dec",
+  "year": "2026",
+  "month": "Dec",
+  "day": "",
+  "medline_date": "",
+  "types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "journal_abbr": "Nurs Open",
+  "history": {
+   "revised": "20261021",
+   "received": "202677",
+   "accepted": "20261023",
+   "medline": "2026129534",
+   "pubmed": "2026129533",
+   "entrez": "2026129038",
+   "pmc-release": "2026128"
+  },
+  "pubdate_summary": "2026 Dec",
+  "epubdate": "",
+  "sortpubdate": "2026/12/01 00:00",
+  "source": "Nurs Open",
+  "title_summary": "Application of a Retrieval-Augmented Generation and Large Language Model-Based Intelligent Question-Answering "
+ },
+ "43174947": {
+  "doi": "10.3390/nu18233981",
+  "pubdate_raw": "2026Nov27",
+  "year": "2026",
+  "month": "Nov",
+  "day": "27",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "Nutrients",
+  "history": {
+   "medline": "20261212533",
+   "pubmed": "20261212533",
+   "received": "2026116",
+   "revised": "20261125",
+   "accepted": "20261125",
+   "entrez": "20261212028"
+  },
+  "pubdate_summary": "2026 Nov 27",
+  "epubdate": "2026 Nov 27",
+  "sortpubdate": "2026/11/27 00:00",
+  "source": "Nutrients",
+  "title_summary": "When Users Push Back: Sycophantic Reversion in Large Language Models' Nutrition Advice-A Bilingual, Multi-Turn"
+ },
+ "43158314": {
+  "doi": "10.1001/jamanetworkopen.2026.48251",
+  "pubdate_raw": "2026Dec01",
+  "year": "2026",
+  "month": "Dec",
+  "day": "01",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "JAMA Netw Open",
+  "history": {
+   "medline": "20261291133",
+   "pubmed": "20261291132",
+   "entrez": "2026129833",
+   "pmc-release": "2026129"
+  },
+  "pubdate_summary": "2026 Dec 1",
+  "epubdate": "2026 Dec 1",
+  "sortpubdate": "2026/12/01 00:00",
+  "source": "JAMA Netw Open",
+  "title_summary": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing."
+ },
+ "43165184": {
+  "doi": "10.1001/jamanetworkopen.2026.48346",
+  "pubdate_raw": "2026Dec01",
+  "year": "2026",
+  "month": "Dec",
+  "day": "01",
+  "medline_date": "",
+  "types": [
+   "Journal Article",
+   "Consensus Statement"
+  ],
+  "journal_abbr": "JAMA Netw Open",
+  "history": {
+   "medline": "202612101737",
+   "pubmed": "202612101736",
+   "entrez": "202612101139"
+  },
+  "pubdate_summary": "2026 Dec 1",
+  "epubdate": "2026 Dec 1",
+  "sortpubdate": "2026/12/01 00:00",
+  "source": "JAMA Netw Open",
+  "title_summary": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement."
+ },
+ "43149679": {
+  "doi": "10.1038/s41746-026-03170-8",
+  "pubdate_raw": "2026Aug26",
+  "year": "2026",
+  "month": "Aug",
+  "day": "26",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "NPJ Digit Med",
+  "history": {
+   "received": "2026327",
+   "accepted": "2026817",
+   "medline": "2026128535",
+   "pubmed": "2026128534",
+   "entrez": "20261272321",
+   "pmc-release": "2026826"
+  },
+  "pubdate_summary": "2026 Aug 26",
+  "epubdate": "2026 Aug 26",
+  "sortpubdate": "2026/08/26 00:00",
+  "source": "NPJ Digit Med",
+  "title_summary": "OncoRAG: graph-based retrieval enabling clinical phenotyping from oncology notes using local mid-size language"
+ },
+ "43174381": {
+  "doi": "10.3390/diagnostics16233986",
+  "pubdate_raw": "2026Nov26",
+  "year": "2026",
+  "month": "Nov",
+  "day": "26",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "Diagnostics (Basel)",
+  "history": {
+   "medline": "20261212534",
+   "pubmed": "20261212533",
+   "received": "2026109",
+   "revised": "2026117",
+   "accepted": "20261110",
+   "entrez": "20261212027"
+  },
+  "pubdate_summary": "2026 Nov 26",
+  "epubdate": "2026 Nov 26",
+  "sortpubdate": "2026/11/26 00:00",
+  "source": "Diagnostics (Basel)",
+  "title_summary": "CARDIA-TR: Faithful, Guideline-Grounded Explanation of Machine Learning Decisions for Coronary Heart Disease U"
+ },
+ "43171535": {
+  "doi": "10.2196/104656",
+  "pubdate_raw": "2026Dec11",
+  "year": "2026",
+  "month": "Dec",
+  "day": "11",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "JMIR AI",
+  "history": {
+   "received": "2026614",
+   "revised": "2026105",
+   "accepted": "2026116",
+   "medline": "202612111735",
+   "pubmed": "202612111734",
+   "entrez": "202612111552"
+  },
+  "pubdate_summary": "2026 Dec 11",
+  "epubdate": "2026 Dec 11",
+  "sortpubdate": "2026/12/11 00:00",
+  "source": "JMIR AI",
+  "title_summary": "Feasibility of Large Language Models for Suggesting Neurosurgical Approaches Under Structured Vignette Conditi"
+ },
+ "43171960": {
+  "doi": "10.1016/j.compbiomed.2026.112143",
+  "pubdate_raw": "2026Dec11",
+  "year": "2026",
+  "month": "Dec",
+  "day": "11",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "Comput Biol Med",
+  "history": {
+   "received": "202699",
+   "revised": "2026115",
+   "accepted": "2026128",
+   "medline": "202612112331",
+   "pubmed": "202612112331",
+   "entrez": "20261211188"
+  },
+  "pubdate_summary": "2026 Dec 11",
+  "epubdate": "2026 Dec 11",
+  "sortpubdate": "2026/12/11 00:00",
+  "source": "Comput Biol Med",
+  "title_summary": "Clinical text anonymization with large language models: A multilingual benchmark in Spanish and Catalan using "
+ },
+ "43165806": {
+  "doi": "10.2196/101838",
+  "pubdate_raw": "2026Dec10",
+  "year": "2026",
+  "month": "Dec",
+  "day": "10",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "JMIR Form Res",
+  "history": {
+   "received": "2026520",
+   "revised": "2026921",
+   "accepted": "2026928",
+   "medline": "202612101737",
+   "pubmed": "202612101736",
+   "entrez": "202612101543",
+   "pmc-release": "20261210"
+  },
+  "pubdate_summary": "2026 Dec 10",
+  "epubdate": "2026 Dec 10",
+  "sortpubdate": "2026/12/10 00:00",
+  "source": "JMIR Form Res",
+  "title_summary": "Use of Large Language Models by Clinicians in the Department of Medicine at a Large Academic Medical Center: C"
+ },
+ "43174334": {
+  "doi": "10.3390/diagnostics16233939",
+  "pubdate_raw": "2026Nov24",
+  "year": "2026",
+  "month": "Nov",
+  "day": "24",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "Diagnostics (Basel)",
+  "history": {
+   "medline": "20261212534",
+   "pubmed": "20261212533",
+   "received": "20261025",
+   "revised": "20261112",
+   "accepted": "20261113",
+   "entrez": "20261212027"
+  },
+  "pubdate_summary": "2026 Nov 24",
+  "epubdate": "2026 Nov 24",
+  "sortpubdate": "2026/11/24 00:00",
+  "source": "Diagnostics (Basel)",
+  "title_summary": "Accuracy and Agreement of GPT-5.6 Sol-Generated Bone Density Estimates with Quantitative Computed Tomography M"
+ },
+ "43173777": {
+  "doi": "10.3390/healthcare14234243",
+  "pubdate_raw": "2026Dec07",
+  "year": "2026",
+  "month": "Dec",
+  "day": "07",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "Healthcare (Basel)",
+  "history": {
+   "medline": "20261212534",
+   "pubmed": "20261212533",
+   "received": "20261022",
+   "revised": "20261129",
+   "accepted": "2026123",
+   "entrez": "20261212025"
+  },
+  "pubdate_summary": "2026 Dec 7",
+  "epubdate": "2026 Dec 7",
+  "sortpubdate": "2026/12/07 00:00",
+  "source": "Healthcare (Basel)",
+  "title_summary": "Clinical Completeness and Reviewer-Dependent Assessment of High-Risk Medication Advice Generated by Large Lang"
+ },
+ "43164294": {
+  "doi": "10.14744/tjtes.2026.62854",
+  "pubdate_raw": "2026Dec",
+  "year": "2026",
+  "month": "Dec",
+  "day": "",
+  "medline_date": "",
+  "types": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "journal_abbr": "Ulus Travma Acil Cerrahi Derg",
+  "history": {
+   "medline": "202612101133",
+   "pubmed": "202612101132",
+   "entrez": "20261210712"
+  },
+  "pubdate_summary": "2026 Dec",
+  "epubdate": "",
+  "sortpubdate": "2026/12/01 00:00",
+  "source": "Ulus Travma Acil Cerrahi Derg",
+  "title_summary": "Vision-enabled ChatGPT for emergency thoracic trauma triage: Diagnostic accuracy compared to thoracic surgery "
+ },
+ "43169167": {
+  "doi": "10.1177/20552076261513977",
+  "pubdate_raw": "2026Jan-Dec",
+  "year": "2026",
+  "month": "",
+  "day": "",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "Digit Health",
+  "history": {
+   "received": "2026610",
+   "revised": "20261021",
+   "accepted": "20261116",
+   "medline": "202612111130",
+   "pubmed": "202612111129",
+   "entrez": "20261211537",
+   "pmc-release": "2026122"
+  },
+  "pubdate_summary": "2026 Jan-Dec",
+  "epubdate": "2026 Dec 2",
+  "sortpubdate": "2026/12/02 00:00",
+  "source": "Digit Health",
+  "title_summary": "Confidence-aware large language model framework for structured phenotyping of hemorrhagic stroke CT reports: A"
+ },
+ "43139994": {
+  "doi": "10.1007/s10916-026-02497-9",
+  "pubdate_raw": "2026Dec05",
+  "year": "2026",
+  "month": "Dec",
+  "day": "05",
+  "medline_date": "",
+  "types": [
+   "Journal Article"
+  ],
+  "journal_abbr": "J Med Syst",
+  "history": {
+   "received": "2026927",
+   "accepted": "20261127",
+   "medline": "2026127042",
+   "pubmed": "2026125534",
+   "entrez": "20261242322",
+   "pmc-release": "2026125"
+  },
+  "pubdate_summary": "2026 Dec 5",
+  "epubdate": "2026 Dec 5",
+  "sortpubdate": "2026/12/05 00:00",
+  "source": "J Med Syst",
+  "title_summary": "OncoClaim: an Expert-Informed LLM-based Clinical Decision Support System for Chemotherapeutic Agent Coverage D"
+ }
+}
