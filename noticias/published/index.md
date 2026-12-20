@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2026-12-19
+updated: 2026-12-20
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2026-12-20 | [🧠 Meta lanza Muse Glimmer 1.5: el modelo agente open-weight de 30B que lidera su clase, corre en una GPU de 24 GB y baja su tasa de alucinación del 84% al 34%](/noticias/2026-12-20-meta-muse-glimmer-1-5-open-weight-30b-agente-local) | Meta / The Decoder / Hugging Face | 🧠 modelos |
 | 2026-12-19 | [🧠 Google lanza Gemini Helium: sustituye a Gemini 4 Hydrogen cinco semanas después, iguala a Claude Opus 5.5 por un tercio del coste y recupera el razonamiento minimal en la API](/noticias/2026-12-19-gemini-helium-reemplaza-hydrogen-opus-5-5-un-tercio-coste) | Google Blog / VentureBeat / The Decoder | 🧠 modelos |
 | 2026-12-18 | [🧠 Mistral lanza Mistral 5 («NemoChonks»): Nano y Flash son open-weight, entrenados con NVIDIA, y Flash marca 40 en el índice de AA siendo el mejor modelo abierto construido fuera de China](/noticias/2026-12-18-mistral-5-nanochonks-nano-flash-open-weights) | VentureBeat / Mistral AI | 🧠 modelos |
 | 2026-12-16 | [🧠 Google lanza Gemini Titanium: su primer frontier dedicado a ciberseguridad, que encontró más de 100 zero-days en 48 horas](/noticias/2026-12-16-gemini-titanium-cybersecurity-frontier-model-fairwind-beacon) | Google / TechCrunch / The Decoder | 🧠 modelos |
