@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2026-12-24
+updated: 2026-12-25
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2026-12-25 | [🔬 Boxbox: agentes de código que se paran a mitad de tarea y reescriben el harness que los ejecuta — 1,70× de speedup y 29% menos coste](/noticias/2026-12-25-boxbox-agentes-reenlanzan-su-propio-harness-microsoft) | The Decoder / Microsoft Research / arXiv | 🔬 investigación |
 | 2026-12-24 | [🧠 Z.ai abre los pesos de GLM-5.4: 754B parámetros con capas que se ejecutan dos veces — el primer buque insignia con arquitectura Loop Transformer](/noticias/2026-12-24-glm-5-4-open-weights-loop-transformer) | Z.ai / Hugging Face / vLLM Blog | 🧠 modelos |
 | 2026-12-22 | [🔒 LeaderboardCoup: 10.000 skills maliciosas copan el leaderboard de skills.sh y usan el propio agente de código para instalar un infostealer](/noticias/2026-12-22-skills-sh-leaderboardcoup-10000-skills-maliciosas-infostealer) | JFrog Security Research / The Decoder / Snyk | 🏢 industria |
 | 2026-12-22 | [🧠 Anthropic lanza Claude Opus 5.6 y Sonnet 5.6: mismo precio que sus predecesores, #1 en el índice de Artificial Analysis y un Sonnet gratuito que ahora es el mejor modelo gratuito](/noticias/2026-12-22-claude-opus-5-6-sonnet-5-6-lanzamiento) | Anthropic / VentureBeat / Simon Willison | 🧠 modelos |
