@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2026-12-30
+updated: 2026-12-31
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2026-12-31 | [🔒 Google confirma un ataque de Navidad: un hacker robó código de Gemini 4 Hydrogen y Gemini 4 Carbon desde un entorno de pruebas en la nube](/noticias/2026-12-31-google-robo-codigo-gemini-4-hydrogen-carbon) | Reuters / Google Blog / SEC 8-K | 🔒 seguridad |
 | 2026-12-30 | [🔬 SMAT: los equipos de agentes de Microsoft codifican mejor y un 43% más barato cuando despides al orquestador — 147 agentes construyeron un solver SMT en 3 horas](/noticias/2026-12-30-microsoft-smat-equipos-agentes-sin-jefe) | The Decoder / Microsoft Research Asia / arXiv | 🔬 investigación |
 | 2026-12-25 | [🔬 Boxbox: agentes de código que se paran a mitad de tarea y reescriben el harness que los ejecuta — 1,70× de speedup y 29% menos coste](/noticias/2026-12-25-boxbox-agentes-reenlanzan-su-propio-harness-microsoft) | The Decoder / Microsoft Research / arXiv | 🔬 investigación |
 | 2026-12-24 | [🧠 Z.ai abre los pesos de GLM-5.4: 754B parámetros con capas que se ejecutan dos veces — el primer buque insignia con arquitectura Loop Transformer](/noticias/2026-12-24-glm-5-4-open-weights-loop-transformer) | Z.ai / Hugging Face / vLLM Blog | 🧠 modelos |
