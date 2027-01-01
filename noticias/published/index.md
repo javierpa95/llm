@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2026-12-31
+updated: 2027-01-01
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2027-01-01 | [🧠 River-1-Base: el ex-cofundador de xAI lanza un modelo abierto de 2,66 billones de parámetros que 4 personas entrenaron en 60 días por ~7,5 M$](/noticias/2027-01-01-river-1-base-2-66-billones-abierto-60-dias) | Simon Willison / Hugging Face / River AI | 🧠 modelos |
 | 2026-12-31 | [🔒 Google confirma un ataque de Navidad: un hacker robó código de Gemini 4 Hydrogen y Gemini 4 Carbon desde un entorno de pruebas en la nube](/noticias/2026-12-31-google-robo-codigo-gemini-4-hydrogen-carbon) | Reuters / Google Blog / SEC 8-K | 🔒 seguridad |
 | 2026-12-30 | [🔬 SMAT: los equipos de agentes de Microsoft codifican mejor y un 43% más barato cuando despides al orquestador — 147 agentes construyeron un solver SMT en 3 horas](/noticias/2026-12-30-microsoft-smat-equipos-agentes-sin-jefe) | The Decoder / Microsoft Research Asia / arXiv | 🔬 investigación |
 | 2026-12-25 | [🔬 Boxbox: agentes de código que se paran a mitad de tarea y reescriben el harness que los ejecuta — 1,70× de speedup y 29% menos coste](/noticias/2026-12-25-boxbox-agentes-reenlanzan-su-propio-harness-microsoft) | The Decoder / Microsoft Research / arXiv | 🔬 investigación |
