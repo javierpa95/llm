@@ -1,7 +1,7 @@
 ---
 title: "📰 Archivo de noticias LLM"
 created: 2026-06-27
-updated: 2027-01-01
+updated: 2027-01-02
 type: index
 ---
 
@@ -12,6 +12,7 @@ type: index
 
 | Fecha | Título | Fuente | Categoría |
 |-------|--------|--------|-----------|
+| 2027-01-02 | [🔬 La IA ya inventa matemáticas que ni los expertos entienden: «tensor geometry», la hipótesis de Riemann y la carrera OpenAI-Anthropic](/noticias/2027-01-02-ia-matematicas-nuevas-tensor-geometry-riemann) | TechCrunch / NYT / Scientific American | 🔬 investigación |
 | 2027-01-01 | [🧠 River-1-Base: el ex-cofundador de xAI lanza un modelo abierto de 2,66 billones de parámetros que 4 personas entrenaron en 60 días por ~7,5 M$](/noticias/2027-01-01-river-1-base-2-66-billones-abierto-60-dias) | Simon Willison / Hugging Face / River AI | 🧠 modelos |
 | 2026-12-31 | [🔒 Google confirma un ataque de Navidad: un hacker robó código de Gemini 4 Hydrogen y Gemini 4 Carbon desde un entorno de pruebas en la nube](/noticias/2026-12-31-google-robo-codigo-gemini-4-hydrogen-carbon) | Reuters / Google Blog / SEC 8-K | 🔒 seguridad |
 | 2026-12-30 | [🔬 SMAT: los equipos de agentes de Microsoft codifican mejor y un 43% más barato cuando despides al orquestador — 147 agentes construyeron un solver SMT en 3 horas](/noticias/2026-12-30-microsoft-smat-equipos-agentes-sin-jefe) | The Decoder / Microsoft Research Asia / arXiv | 🔬 investigación |
